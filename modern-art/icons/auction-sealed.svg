@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="envelopeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9800;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E65100;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="8" y="16" width="48" height="36" rx="3" fill="white" stroke="url(#envelopeGrad)" stroke-width="3"/>
+  <path d="M8 20L32 40L56 20" stroke="url(#envelopeGrad)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <circle cx="32" cy="36" r="4" fill="url(#envelopeGrad)"/>
+  <rect x="28" y="34" width="8" height="4" fill="white"/>
+</svg>
